@@ -1,0 +1,71 @@
+{
+  "value_baseline": {
+    "Q1": {
+      "value_CNOT": 282705134,
+      "value_phase_width_before_A": 699,
+      "rank_Toffoli": 11857740,
+      "system_allocation_before_A": 746200,
+      "nominal_sample_key_replicas": 19
+    },
+    "Q2": {
+      "value_CNOT": 365350892,
+      "value_phase_width_before_A": 984,
+      "rank_Toffoli": 26400138,
+      "system_allocation_before_A": 867150,
+      "nominal_sample_key_replicas": 15
+    }
+  },
+  "sensitivity": [
+    [
+      8,
+      256,
+      478,
+      6,
+      1336,
+      false,
+      68.0,
+      60.0
+    ],
+    [
+      9,
+      512,
+      475,
+      3,
+      970,
+      false,
+      68.5,
+      59.5
+    ],
+    [
+      10,
+      1024,
+      472,
+      2,
+      846,
+      true,
+      69.0,
+      59.0
+    ],
+    [
+      12,
+      4096,
+      467,
+      1,
+      720,
+      true,
+      70.0,
+      58.0
+    ],
+    [
+      16,
+      65536,
+      455,
+      1,
+      704,
+      true,
+      72.0,
+      56.0
+    ]
+  ],
+  "sorted_MITM_finite_checks": 6561
+}

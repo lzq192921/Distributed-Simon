@@ -1,0 +1,9 @@
+ensemble {'n': 5, 't': 1, 'p': 4, 'kappa': 4, 'trials': 100, 'good_offsets': 187, 'zero_offsets': 13, 'rho_lt_quarter': 2, 'rho_le_quarter': 162, 'exact_two_marks': 187, 'any_extra_true_period': 0, 'max_rho': 0.5, 'unique_five_value': 100, 'false_verified': 0}
+ensemble {'n': 6, 't': 1, 'p': 4, 'kappa': 6, 'trials': 100, 'good_offsets': 184, 'zero_offsets': 16, 'rho_lt_quarter': 4, 'rho_le_quarter': 170, 'exact_two_marks': 184, 'any_extra_true_period': 0, 'max_rho': 0.5, 'unique_five_value': 100, 'false_verified': 0}
+ensemble {'n': 7, 't': 1, 'p': 6, 'kappa': 6, 'trials': 100, 'good_offsets': 195, 'zero_offsets': 5, 'rho_lt_quarter': 195, 'rho_le_quarter': 195, 'exact_two_marks': 195, 'any_extra_true_period': 0, 'max_rho': 0.1875, 'unique_five_value': 100, 'false_verified': 0}
+ensemble {'n': 8, 't': 2, 'p': 6, 'kappa': 6, 'trials': 100, 'good_offsets': 195, 'zero_offsets': 5, 'rho_lt_quarter': 195, 'rho_le_quarter': 195, 'exact_two_marks': 195, 'any_extra_true_period': 0, 'max_rho': 0.1875, 'unique_five_value': 100, 'false_verified': 0}
+ensemble {'n': 9, 't': 2, 'p': 7, 'kappa': 7, 'trials': 100, 'good_offsets': 199, 'zero_offsets': 1, 'rho_lt_quarter': 199, 'rho_le_quarter': 199, 'exact_two_marks': 199, 'any_extra_true_period': 0, 'max_rho': 0.09375, 'unique_five_value': 100, 'false_verified': 0}
+ensemble {'n': 10, 't': 2, 'p': 6, 'kappa': 10, 'trials': 100, 'good_offsets': 197, 'zero_offsets': 3, 'rho_lt_quarter': 197, 'rho_le_quarter': 197, 'exact_two_marks': 197, 'any_extra_true_period': 0, 'max_rho': 0.125, 'unique_five_value': 100, 'false_verified': 0}
+actual Aer search (5, 1, 4) rho 0.25 success 0.1367374211549759 width 20 R 2 recover 86 full keys 86 err 7.494005416219807e-16
+actual Aer search (6, 1, 4) rho 0.25 success 0.01687259228126175 width 22 R 4 recover 97 full keys 97 err 6.418476861114186e-16
+PASS all tests

@@ -1,0 +1,7876 @@
+{
+  "python": "3.12.16",
+  "qiskit": "2.6.3",
+  "aer": "0.18.4",
+  "numpy": "2.5.5",
+  "seed": 20261218,
+  "full_register_cases": [
+    {
+      "qubits": 8,
+      "logical_ops": 40,
+      "logical_depth": 13,
+      "aer_compiled_ops": 41,
+      "amplitude_error": 3.838024649264846e-16,
+      "residual_probability": 7.566439107481652e-32,
+      "forbidden_probability": 0.0,
+      "n": 3,
+      "t": 1,
+      "m": 2,
+      "s": 1,
+      "mode": "A",
+      "linear": false,
+      "mask": 0,
+      "hashes": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          7,
+          3
+        ]
+      ],
+      "f": [
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "qubits": 8,
+      "logical_ops": 48,
+      "logical_depth": 13,
+      "aer_compiled_ops": 49,
+      "amplitude_error": 8.644120806353811e-16,
+      "residual_probability": 7.566439107481645e-32,
+      "forbidden_probability": 0.0,
+      "n": 3,
+      "t": 1,
+      "m": 2,
+      "s": 1,
+      "mode": "A",
+      "linear": false,
+      "mask": 3,
+      "hashes": [
+        [
+          10,
+          1
+        ],
+        [
+          15,
+          7
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "f": [
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "qubits": 8,
+      "logical_ops": 44,
+      "logical_depth": 13,
+      "aer_compiled_ops": 45,
+      "amplitude_error": 6.223069156851325e-16,
+      "residual_probability": 7.56643910748165e-32,
+      "forbidden_probability": 0.0,
+      "n": 3,
+      "t": 1,
+      "m": 2,
+      "s": 1,
+      "mode": "A",
+      "linear": false,
+      "mask": 1,
+      "hashes": [
+        [
+          0,
+          4
+        ],
+        [
+          13,
+          4
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "f": [
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "qubits": 14,
+      "logical_ops": 146,
+      "logical_depth": 42,
+      "aer_compiled_ops": 147,
+      "amplitude_error": 7.431281675473934e-16,
+      "residual_probability": 7.714349568132167e-32,
+      "forbidden_probability": 0.0,
+      "n": 3,
+      "t": 1,
+      "m": 2,
+      "s": 1,
+      "mode": "B",
+      "linear": false,
+      "mask": 2,
+      "hashes": [
+        [
+          9,
+          0
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          13,
+          0
+        ]
+      ],
+      "f": [
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "qubits": 14,
+      "logical_ops": 158,
+      "logical_depth": 46,
+      "aer_compiled_ops": 159,
+      "amplitude_error": 8.644120806353809e-16,
+      "residual_probability": 9.532120437736724e-32,
+      "forbidden_probability": 0.0,
+      "n": 3,
+      "t": 1,
+      "m": 2,
+      "s": 1,
+      "mode": "B",
+      "linear": false,
+      "mask": 2,
+      "hashes": [
+        [
+          4,
+          4
+        ],
+        [
+          15,
+          1
+        ],
+        [
+          8,
+          4
+        ]
+      ],
+      "f": [
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "qubits": 14,
+      "logical_ops": 170,
+      "logical_depth": 49,
+      "aer_compiled_ops": 171,
+      "amplitude_error": 8.644120806353809e-16,
+      "residual_probability": 1.0261508242643689e-31,
+      "forbidden_probability": 0.0,
+      "n": 3,
+      "t": 1,
+      "m": 2,
+      "s": 1,
+      "mode": "B",
+      "linear": false,
+      "mask": 0,
+      "hashes": [
+        [
+          11,
+          3
+        ],
+        [
+          15,
+          0
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "f": [
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "qubits": 8,
+      "logical_ops": 32,
+      "logical_depth": 11,
+      "aer_compiled_ops": 33,
+      "amplitude_error": 3.838024649264846e-16,
+      "residual_probability": 7.508661209150035e-32,
+      "forbidden_probability": 0.0,
+      "n": 3,
+      "t": 1,
+      "m": 2,
+      "s": 1,
+      "mode": "A",
+      "linear": true,
+      "mask": 0,
+      "hashes": [
+        [
+          12,
+          2
+        ],
+        [
+          11,
+          0
+        ],
+        [
+          15,
+          2
+        ]
+      ],
+      "f": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ]
+    },
+    {
+      "qubits": 8,
+      "logical_ops": 32,
+      "logical_depth": 11,
+      "aer_compiled_ops": 33,
+      "amplitude_error": 3.838024649264846e-16,
+      "residual_probability": 7.508661209150035e-32,
+      "forbidden_probability": 0.0,
+      "n": 3,
+      "t": 1,
+      "m": 2,
+      "s": 1,
+      "mode": "A",
+      "linear": true,
+      "mask": 0,
+      "hashes": [
+        [
+          1,
+          4
+        ],
+        [
+          9,
+          7
+        ],
+        [
+          9,
+          3
+        ]
+      ],
+      "f": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ]
+    },
+    {
+      "qubits": 8,
+      "logical_ops": 32,
+      "logical_depth": 11,
+      "aer_compiled_ops": 33,
+      "amplitude_error": 3.838024649264846e-16,
+      "residual_probability": 7.508661209150035e-32,
+      "forbidden_probability": 0.0,
+      "n": 3,
+      "t": 1,
+      "m": 2,
+      "s": 1,
+      "mode": "A",
+      "linear": true,
+      "mask": 0,
+      "hashes": [
+        [
+          2,
+          4
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          15,
+          6
+        ]
+      ],
+      "f": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ]
+    },
+    {
+      "qubits": 14,
+      "logical_ops": 158,
+      "logical_depth": 41,
+      "aer_compiled_ops": 159,
+      "amplitude_error": 7.431281675473936e-16,
+      "residual_probability": 1.0179539896947829e-31,
+      "forbidden_probability": 0.0,
+      "n": 3,
+      "t": 1,
+      "m": 2,
+      "s": 1,
+      "mode": "B",
+      "linear": true,
+      "mask": 3,
+      "hashes": [
+        [
+          11,
+          7
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          7,
+          2
+        ]
+      ],
+      "f": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ]
+    },
+    {
+      "qubits": 14,
+      "logical_ops": 130,
+      "logical_depth": 33,
+      "aer_compiled_ops": 131,
+      "amplitude_error": 7.676049298529691e-16,
+      "residual_probability": 6.748919021978363e-32,
+      "forbidden_probability": 0.0,
+      "n": 3,
+      "t": 1,
+      "m": 2,
+      "s": 1,
+      "mode": "B",
+      "linear": true,
+      "mask": 1,
+      "hashes": [
+        [
+          9,
+          6
+        ],
+        [
+          8,
+          6
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "f": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ]
+    },
+    {
+      "qubits": 14,
+      "logical_ops": 142,
+      "logical_depth": 41,
+      "aer_compiled_ops": 143,
+      "amplitude_error": 8.644120806353811e-16,
+      "residual_probability": 8.679780114285968e-32,
+      "forbidden_probability": 0.0,
+      "n": 3,
+      "t": 1,
+      "m": 2,
+      "s": 1,
+      "mode": "B",
+      "linear": true,
+      "mask": 2,
+      "hashes": [
+        [
+          10,
+          1
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "f": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ]
+    },
+    {
+      "qubits": 8,
+      "logical_ops": 42,
+      "logical_depth": 13,
+      "aer_compiled_ops": 43,
+      "amplitude_error": 6.223069156851325e-16,
+      "residual_probability": 8.721997074113992e-32,
+      "forbidden_probability": 3.9419924510933656e-33,
+      "n": 3,
+      "t": 1,
+      "m": 2,
+      "s": 2,
+      "mode": "A",
+      "linear": false,
+      "mask": 2,
+      "hashes": [
+        [
+          3,
+          0
+        ],
+        [
+          13,
+          3
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "f": [
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "qubits": 8,
+      "logical_ops": 42,
+      "logical_depth": 13,
+      "aer_compiled_ops": 43,
+      "amplitude_error": 6.223069156851325e-16,
+      "residual_probability": 8.721997074113992e-32,
+      "forbidden_probability": 3.9419924510933656e-33,
+      "n": 3,
+      "t": 1,
+      "m": 2,
+      "s": 2,
+      "mode": "A",
+      "linear": false,
+      "mask": 2,
+      "hashes": [
+        [
+          7,
+          1
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          8,
+          3
+        ]
+      ],
+      "f": [
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "qubits": 8,
+      "logical_ops": 42,
+      "logical_depth": 13,
+      "aer_compiled_ops": 43,
+      "amplitude_error": 6.223069156851325e-16,
+      "residual_probability": 8.721997074113991e-32,
+      "forbidden_probability": 3.941992451093363e-33,
+      "n": 3,
+      "t": 1,
+      "m": 2,
+      "s": 2,
+      "mode": "A",
+      "linear": false,
+      "mask": 1,
+      "hashes": [
+        [
+          15,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "f": [
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "qubits": 14,
+      "logical_ops": 150,
+      "logical_depth": 47,
+      "aer_compiled_ops": 151,
+      "amplitude_error": 8.644120806353809e-16,
+      "residual_probability": 1.091385884977516e-31,
+      "forbidden_probability": 6.830887367674231e-33,
+      "n": 3,
+      "t": 1,
+      "m": 2,
+      "s": 2,
+      "mode": "B",
+      "linear": false,
+      "mask": 0,
+      "hashes": [
+        [
+          11,
+          0
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          12,
+          4
+        ]
+      ],
+      "f": [
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "qubits": 14,
+      "logical_ops": 182,
+      "logical_depth": 53,
+      "aer_compiled_ops": 183,
+      "amplitude_error": 8.644120806353809e-16,
+      "residual_probability": 9.640279512519396e-32,
+      "forbidden_probability": 6.830887367674223e-33,
+      "n": 3,
+      "t": 1,
+      "m": 2,
+      "s": 2,
+      "mode": "B",
+      "linear": false,
+      "mask": 3,
+      "hashes": [
+        [
+          11,
+          5
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          15,
+          5
+        ]
+      ],
+      "f": [
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "qubits": 14,
+      "logical_ops": 158,
+      "logical_depth": 50,
+      "aer_compiled_ops": 159,
+      "amplitude_error": 8.644120806353809e-16,
+      "residual_probability": 1.8001281045120188e-31,
+      "forbidden_probability": 6.830887367674227e-33,
+      "n": 3,
+      "t": 1,
+      "m": 2,
+      "s": 2,
+      "mode": "B",
+      "linear": false,
+      "mask": 1,
+      "hashes": [
+        [
+          12,
+          0
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          9,
+          5
+        ]
+      ],
+      "f": [
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "qubits": 8,
+      "logical_ops": 34,
+      "logical_depth": 15,
+      "aer_compiled_ops": 35,
+      "amplitude_error": 3.8380246492648457e-16,
+      "residual_probability": 8.664219175782375e-32,
+      "forbidden_probability": 6.830887367674221e-33,
+      "n": 3,
+      "t": 1,
+      "m": 2,
+      "s": 2,
+      "mode": "A",
+      "linear": true,
+      "mask": 0,
+      "hashes": [
+        [
+          2,
+          6
+        ],
+        [
+          11,
+          4
+        ],
+        [
+          4,
+          7
+        ]
+      ],
+      "f": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "qubits": 8,
+      "logical_ops": 34,
+      "logical_depth": 15,
+      "aer_compiled_ops": 35,
+      "amplitude_error": 3.8380246492648457e-16,
+      "residual_probability": 8.664219175782375e-32,
+      "forbidden_probability": 6.830887367674221e-33,
+      "n": 3,
+      "t": 1,
+      "m": 2,
+      "s": 2,
+      "mode": "A",
+      "linear": true,
+      "mask": 0,
+      "hashes": [
+        [
+          3,
+          2
+        ],
+        [
+          10,
+          5
+        ],
+        [
+          9,
+          7
+        ]
+      ],
+      "f": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "qubits": 8,
+      "logical_ops": 38,
+      "logical_depth": 15,
+      "aer_compiled_ops": 39,
+      "amplitude_error": 6.223069156851325e-16,
+      "residual_probability": 8.664219175782375e-32,
+      "forbidden_probability": 6.830887367674225e-33,
+      "n": 3,
+      "t": 1,
+      "m": 2,
+      "s": 2,
+      "mode": "A",
+      "linear": true,
+      "mask": 1,
+      "hashes": [
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          6,
+          0
+        ]
+      ],
+      "f": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "qubits": 14,
+      "logical_ops": 170,
+      "logical_depth": 53,
+      "aer_compiled_ops": 171,
+      "amplitude_error": 9.8598793732361e-16,
+      "residual_probability": 7.175089183703739e-32,
+      "forbidden_probability": 6.830887367674228e-33,
+      "n": 3,
+      "t": 1,
+      "m": 2,
+      "s": 2,
+      "mode": "B",
+      "linear": true,
+      "mask": 3,
+      "hashes": [
+        [
+          11,
+          7
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          11,
+          3
+        ]
+      ],
+      "f": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "qubits": 14,
+      "logical_ops": 122,
+      "logical_depth": 44,
+      "aer_compiled_ops": 123,
+      "amplitude_error": 9.8598793732361e-16,
+      "residual_probability": 7.714349568132161e-32,
+      "forbidden_probability": 6.830887367674232e-33,
+      "n": 3,
+      "t": 1,
+      "m": 2,
+      "s": 2,
+      "mode": "B",
+      "linear": true,
+      "mask": 3,
+      "hashes": [
+        [
+          8,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          10,
+          0
+        ]
+      ],
+      "f": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "qubits": 14,
+      "logical_ops": 154,
+      "logical_depth": 53,
+      "aer_compiled_ops": 155,
+      "amplitude_error": 8.64412080635381e-16,
+      "residual_probability": 5.675329401041879e-32,
+      "forbidden_probability": 6.83088736767423e-33,
+      "n": 3,
+      "t": 1,
+      "m": 2,
+      "s": 2,
+      "mode": "B",
+      "linear": true,
+      "mask": 3,
+      "hashes": [
+        [
+          10,
+          3
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "f": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "qubits": 8,
+      "logical_ops": 42,
+      "logical_depth": 13,
+      "aer_compiled_ops": 43,
+      "amplitude_error": 6.223069156851325e-16,
+      "residual_probability": 8.876071469664971e-32,
+      "forbidden_probability": 4.6160679316289e-33,
+      "n": 3,
+      "t": 1,
+      "m": 2,
+      "s": 3,
+      "mode": "A",
+      "linear": false,
+      "mask": 2,
+      "hashes": [
+        [
+          0,
+          7
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "f": [
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    {
+      "qubits": 8,
+      "logical_ops": 42,
+      "logical_depth": 13,
+      "aer_compiled_ops": 43,
+      "amplitude_error": 6.223069156851325e-16,
+      "residual_probability": 8.876071469664971e-32,
+      "forbidden_probability": 4.6160679316289e-33,
+      "n": 3,
+      "t": 1,
+      "m": 2,
+      "s": 3,
+      "mode": "A",
+      "linear": false,
+      "mask": 2,
+      "hashes": [
+        [
+          0,
+          7
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          13,
+          3
+        ]
+      ],
+      "f": [
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    {
+      "qubits": 8,
+      "logical_ops": 46,
+      "logical_depth": 13,
+      "aer_compiled_ops": 47,
+      "amplitude_error": 8.644120806353811e-16,
+      "residual_probability": 8.876071469664967e-32,
+      "forbidden_probability": 4.616067931628898e-33,
+      "n": 3,
+      "t": 1,
+      "m": 2,
+      "s": 3,
+      "mode": "A",
+      "linear": false,
+      "mask": 3,
+      "hashes": [
+        [
+          8,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "f": [
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    {
+      "qubits": 14,
+      "logical_ops": 150,
+      "logical_depth": 36,
+      "aer_compiled_ops": 151,
+      "amplitude_error": 9.8598793732361e-16,
+      "residual_probability": 8.140519729857541e-32,
+      "forbidden_probability": 1.7616095056242745e-32,
+      "n": 3,
+      "t": 1,
+      "m": 2,
+      "s": 3,
+      "mode": "B",
+      "linear": false,
+      "mask": 0,
+      "hashes": [
+        [
+          0,
+          2
+        ],
+        [
+          11,
+          6
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "f": [
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    {
+      "qubits": 14,
+      "logical_ops": 162,
+      "logical_depth": 49,
+      "aer_compiled_ops": 163,
+      "amplitude_error": 8.64412080635381e-16,
+      "residual_probability": 7.71434956813216e-32,
+      "forbidden_probability": 1.7616095056242726e-32,
+      "n": 3,
+      "t": 1,
+      "m": 2,
+      "s": 3,
+      "mode": "B",
+      "linear": false,
+      "mask": 1,
+      "hashes": [
+        [
+          5,
+          5
+        ],
+        [
+          10,
+          4
+        ],
+        [
+          6,
+          4
+        ]
+      ],
+      "f": [
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    {
+      "qubits": 14,
+      "logical_ops": 150,
+      "logical_depth": 44,
+      "aer_compiled_ops": 151,
+      "amplitude_error": 7.431281675473935e-16,
+      "residual_probability": 1.4606713195078276e-31,
+      "forbidden_probability": 1.761609505624274e-32,
+      "n": 3,
+      "t": 1,
+      "m": 2,
+      "s": 3,
+      "mode": "B",
+      "linear": false,
+      "mask": 2,
+      "hashes": [
+        [
+          8,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          7,
+          6
+        ]
+      ],
+      "f": [
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    {
+      "qubits": 8,
+      "logical_ops": 38,
+      "logical_depth": 12,
+      "aer_compiled_ops": 39,
+      "amplitude_error": 6.223069156851325e-16,
+      "residual_probability": 9.049405164659822e-32,
+      "forbidden_probability": 9.912375278693796e-33,
+      "n": 3,
+      "t": 1,
+      "m": 2,
+      "s": 3,
+      "mode": "A",
+      "linear": true,
+      "mask": 2,
+      "hashes": [
+        [
+          15,
+          1
+        ],
+        [
+          14,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "f": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ]
+      ]
+    },
+    {
+      "qubits": 8,
+      "logical_ops": 42,
+      "logical_depth": 12,
+      "aer_compiled_ops": 43,
+      "amplitude_error": 8.644120806353811e-16,
+      "residual_probability": 9.049405164659816e-32,
+      "forbidden_probability": 9.912375278693796e-33,
+      "n": 3,
+      "t": 1,
+      "m": 2,
+      "s": 3,
+      "mode": "A",
+      "linear": true,
+      "mask": 3,
+      "hashes": [
+        [
+          9,
+          0
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          11,
+          3
+        ]
+      ],
+      "f": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ]
+      ]
+    },
+    {
+      "qubits": 8,
+      "logical_ops": 38,
+      "logical_depth": 12,
+      "aer_compiled_ops": 39,
+      "amplitude_error": 6.223069156851325e-16,
+      "residual_probability": 9.049405164659822e-32,
+      "forbidden_probability": 9.912375278693801e-33,
+      "n": 3,
+      "t": 1,
+      "m": 2,
+      "s": 3,
+      "mode": "A",
+      "linear": true,
+      "mask": 1,
+      "hashes": [
+        [
+          15,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          12,
+          0
+        ]
+      ],
+      "f": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ]
+      ]
+    },
+    {
+      "qubits": 14,
+      "logical_ops": 150,
+      "logical_depth": 44,
+      "aer_compiled_ops": 151,
+      "amplitude_error": 9.8598793732361e-16,
+      "residual_probability": 9.105950276011344e-32,
+      "forbidden_probability": 6.830887367674223e-33,
+      "n": 3,
+      "t": 1,
+      "m": 2,
+      "s": 3,
+      "mode": "B",
+      "linear": true,
+      "mask": 0,
+      "hashes": [
+        [
+          8,
+          6
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          7,
+          3
+        ]
+      ],
+      "f": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ]
+      ]
+    },
+    {
+      "qubits": 14,
+      "logical_ops": 146,
+      "logical_depth": 46,
+      "aer_compiled_ops": 147,
+      "amplitude_error": 8.644120806353809e-16,
+      "residual_probability": 9.840269228838679e-32,
+      "forbidden_probability": 6.830887367674221e-33,
+      "n": 3,
+      "t": 1,
+      "m": 2,
+      "s": 3,
+      "mode": "B",
+      "linear": true,
+      "mask": 0,
+      "hashes": [
+        [
+          5,
+          7
+        ],
+        [
+          14,
+          0
+        ],
+        [
+          8,
+          0
+        ]
+      ],
+      "f": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ]
+      ]
+    },
+    {
+      "qubits": 14,
+      "logical_ops": 138,
+      "logical_depth": 32,
+      "aer_compiled_ops": 139,
+      "amplitude_error": 1.0045646158808808e-15,
+      "residual_probability": 6.748919021978364e-32,
+      "forbidden_probability": 6.830887367674235e-33,
+      "n": 3,
+      "t": 1,
+      "m": 2,
+      "s": 3,
+      "mode": "B",
+      "linear": true,
+      "mask": 2,
+      "hashes": [
+        [
+          8,
+          7
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "f": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ]
+      ]
+    },
+    {
+      "qubits": 8,
+      "logical_ops": 46,
+      "logical_depth": 13,
+      "aer_compiled_ops": 47,
+      "amplitude_error": 8.644120806353811e-16,
+      "residual_probability": 7.566439107481646e-32,
+      "forbidden_probability": 4.616067931628897e-33,
+      "n": 3,
+      "t": 1,
+      "m": 2,
+      "s": 5,
+      "mode": "A",
+      "linear": false,
+      "mask": 3,
+      "hashes": [
+        [
+          12,
+          5
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "f": [
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    {
+      "qubits": 8,
+      "logical_ops": 38,
+      "logical_depth": 13,
+      "aer_compiled_ops": 39,
+      "amplitude_error": 3.838024649264846e-16,
+      "residual_probability": 7.566439107481652e-32,
+      "forbidden_probability": 4.616067931628897e-33,
+      "n": 3,
+      "t": 1,
+      "m": 2,
+      "s": 5,
+      "mode": "A",
+      "linear": false,
+      "mask": 0,
+      "hashes": [
+        [
+          11,
+          1
+        ],
+        [
+          12,
+          6
+        ],
+        [
+          14,
+          7
+        ]
+      ],
+      "f": [
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    {
+      "qubits": 8,
+      "logical_ops": 42,
+      "logical_depth": 13,
+      "aer_compiled_ops": 43,
+      "amplitude_error": 6.223069156851325e-16,
+      "residual_probability": 7.566439107481649e-32,
+      "forbidden_probability": 4.616067931628898e-33,
+      "n": 3,
+      "t": 1,
+      "m": 2,
+      "s": 5,
+      "mode": "A",
+      "linear": false,
+      "mask": 2,
+      "hashes": [
+        [
+          11,
+          2
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          8,
+          1
+        ]
+      ],
+      "f": [
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    {
+      "qubits": 14,
+      "logical_ops": 158,
+      "logical_depth": 47,
+      "aer_compiled_ops": 159,
+      "amplitude_error": 8.64412080635381e-16,
+      "residual_probability": 8.140519729857541e-32,
+      "forbidden_probability": 1.7616095056242726e-32,
+      "n": 3,
+      "t": 1,
+      "m": 2,
+      "s": 5,
+      "mode": "B",
+      "linear": false,
+      "mask": 0,
+      "hashes": [
+        [
+          4,
+          3
+        ],
+        [
+          12,
+          6
+        ],
+        [
+          9,
+          6
+        ]
+      ],
+      "f": [
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    {
+      "qubits": 14,
+      "logical_ops": 150,
+      "logical_depth": 43,
+      "aer_compiled_ops": 151,
+      "amplitude_error": 7.431281675473935e-16,
+      "residual_probability": 9.527189289816348e-32,
+      "forbidden_probability": 1.761609505624274e-32,
+      "n": 3,
+      "t": 1,
+      "m": 2,
+      "s": 5,
+      "mode": "B",
+      "linear": false,
+      "mask": 2,
+      "hashes": [
+        [
+          4,
+          5
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          10,
+          5
+        ]
+      ],
+      "f": [
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    {
+      "qubits": 14,
+      "logical_ops": 170,
+      "logical_depth": 44,
+      "aer_compiled_ops": 171,
+      "amplitude_error": 7.431281675473936e-16,
+      "residual_probability": 8.715833139213528e-32,
+      "forbidden_probability": 1.761609505624273e-32,
+      "n": 3,
+      "t": 1,
+      "m": 2,
+      "s": 5,
+      "mode": "B",
+      "linear": false,
+      "mask": 2,
+      "hashes": [
+        [
+          11,
+          7
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          9,
+          3
+        ]
+      ],
+      "f": [
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    {
+      "qubits": 8,
+      "logical_ops": 34,
+      "logical_depth": 12,
+      "aer_compiled_ops": 35,
+      "amplitude_error": 3.838024649264846e-16,
+      "residual_probability": 9.819777142414718e-32,
+      "forbidden_probability": 8.37163132318401e-33,
+      "n": 3,
+      "t": 1,
+      "m": 2,
+      "s": 5,
+      "mode": "A",
+      "linear": true,
+      "mask": 0,
+      "hashes": [
+        [
+          0,
+          5
+        ],
+        [
+          14,
+          1
+        ],
+        [
+          12,
+          7
+        ]
+      ],
+      "f": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          3,
+          2
+        ]
+      ]
+    },
+    {
+      "qubits": 8,
+      "logical_ops": 42,
+      "logical_depth": 12,
+      "aer_compiled_ops": 43,
+      "amplitude_error": 8.644120806353811e-16,
+      "residual_probability": 9.819777142414712e-32,
+      "forbidden_probability": 8.371631323184013e-33,
+      "n": 3,
+      "t": 1,
+      "m": 2,
+      "s": 5,
+      "mode": "A",
+      "linear": true,
+      "mask": 3,
+      "hashes": [
+        [
+          8,
+          7
+        ],
+        [
+          13,
+          2
+        ],
+        [
+          3,
+          6
+        ]
+      ],
+      "f": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          3,
+          2
+        ]
+      ]
+    },
+    {
+      "qubits": 8,
+      "logical_ops": 38,
+      "logical_depth": 12,
+      "aer_compiled_ops": 39,
+      "amplitude_error": 6.223069156851325e-16,
+      "residual_probability": 9.819777142414715e-32,
+      "forbidden_probability": 8.37163132318401e-33,
+      "n": 3,
+      "t": 1,
+      "m": 2,
+      "s": 5,
+      "mode": "A",
+      "linear": true,
+      "mask": 1,
+      "hashes": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          9,
+          7
+        ]
+      ],
+      "f": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          3,
+          2
+        ]
+      ]
+    },
+    {
+      "qubits": 14,
+      "logical_ops": 146,
+      "logical_depth": 43,
+      "aer_compiled_ops": 147,
+      "amplitude_error": 8.64412080635381e-16,
+      "residual_probability": 9.142003300938902e-32,
+      "forbidden_probability": 1.7616095056242726e-32,
+      "n": 3,
+      "t": 1,
+      "m": 2,
+      "s": 5,
+      "mode": "B",
+      "linear": true,
+      "mask": 2,
+      "hashes": [
+        [
+          11,
+          0
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          12,
+          5
+        ]
+      ],
+      "f": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          3,
+          2
+        ]
+      ]
+    },
+    {
+      "qubits": 14,
+      "logical_ops": 154,
+      "logical_depth": 41,
+      "aer_compiled_ops": 155,
+      "amplitude_error": 8.64412080635381e-16,
+      "residual_probability": 9.640279512519396e-32,
+      "forbidden_probability": 1.7616095056242726e-32,
+      "n": 3,
+      "t": 1,
+      "m": 2,
+      "s": 5,
+      "mode": "B",
+      "linear": true,
+      "mask": 2,
+      "hashes": [
+        [
+          10,
+          5
+        ],
+        [
+          10,
+          7
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "f": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          3,
+          2
+        ]
+      ]
+    },
+    {
+      "qubits": 14,
+      "logical_ops": 154,
+      "logical_depth": 46,
+      "aer_compiled_ops": 155,
+      "amplitude_error": 1.0045646158808808e-15,
+      "residual_probability": 6.368664181021284e-32,
+      "forbidden_probability": 8.371631323184013e-33,
+      "n": 3,
+      "t": 1,
+      "m": 2,
+      "s": 5,
+      "mode": "B",
+      "linear": true,
+      "mask": 0,
+      "hashes": [
+        [
+          14,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "f": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          3,
+          2
+        ]
+      ]
+    },
+    {
+      "qubits": 12,
+      "logical_ops": 96,
+      "logical_depth": 26,
+      "aer_compiled_ops": 97,
+      "amplitude_error": 1.0468535688515708e-15,
+      "residual_probability": 1.0759842615753882e-31,
+      "forbidden_probability": 0.0,
+      "n": 4,
+      "t": 1,
+      "m": 3,
+      "s": 1,
+      "mode": "A",
+      "linear": false,
+      "mask": 6,
+      "hashes": [
+        [
+          23,
+          3
+        ],
+        [
+          10,
+          1
+        ],
+        [
+          12,
+          0
+        ]
+      ],
+      "f": [
+        [
+          7,
+          7
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          3,
+          3
+        ]
+      ]
+    },
+    {
+      "qubits": 12,
+      "logical_ops": 92,
+      "logical_depth": 26,
+      "aer_compiled_ops": 93,
+      "amplitude_error": 8.037253634287729e-16,
+      "residual_probability": 1.0759842615753886e-31,
+      "forbidden_probability": 0.0,
+      "n": 4,
+      "t": 1,
+      "m": 3,
+      "s": 1,
+      "mode": "A",
+      "linear": false,
+      "mask": 4,
+      "hashes": [
+        [
+          30,
+          4
+        ],
+        [
+          22,
+          3
+        ],
+        [
+          20,
+          4
+        ]
+      ],
+      "f": [
+        [
+          7,
+          7
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          3,
+          3
+        ]
+      ]
+    },
+    {
+      "qubits": 12,
+      "logical_ops": 92,
+      "logical_depth": 26,
+      "aer_compiled_ops": 93,
+      "amplitude_error": 8.037253634287729e-16,
+      "residual_probability": 1.0759842615753886e-31,
+      "forbidden_probability": 0.0,
+      "n": 4,
+      "t": 1,
+      "m": 3,
+      "s": 1,
+      "mode": "A",
+      "linear": false,
+      "mask": 4,
+      "hashes": [
+        [
+          11,
+          0
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          25,
+          0
+        ]
+      ],
+      "f": [
+        [
+          7,
+          7
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          3,
+          3
+        ]
+      ]
+    },
+    {
+      "qubits": 18,
+      "logical_ops": 246,
+      "logical_depth": 73,
+      "aer_compiled_ops": 247,
+      "amplitude_error": 1.046853568851571e-15,
+      "residual_probability": 1.615485387246863e-31,
+      "forbidden_probability": 0.0,
+      "n": 4,
+      "t": 1,
+      "m": 3,
+      "s": 1,
+      "mode": "B",
+      "linear": false,
+      "mask": 3,
+      "hashes": [
+        [
+          12,
+          6
+        ],
+        [
+          25,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "f": [
+        [
+          7,
+          7
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          3,
+          3
+        ]
+      ]
+    },
+    {
+      "qubits": 18,
+      "logical_ops": 262,
+      "logical_depth": 74,
+      "aer_compiled_ops": 263,
+      "amplitude_error": 9.251707028388724e-16,
+      "residual_probability": 6.040023303495362e-32,
+      "forbidden_probability": 0.0,
+      "n": 4,
+      "t": 1,
+      "m": 3,
+      "s": 1,
+      "mode": "B",
+      "linear": false,
+      "mask": 2,
+      "hashes": [
+        [
+          18,
+          1
+        ],
+        [
+          11,
+          5
+        ],
+        [
+          20,
+          5
+        ]
+      ],
+      "f": [
+        [
+          7,
+          7
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          3,
+          3
+        ]
+      ]
+    },
+    {
+      "qubits": 18,
+      "logical_ops": 250,
+      "logical_depth": 73,
+      "aer_compiled_ops": 251,
+      "amplitude_error": 9.251707028388724e-16,
+      "residual_probability": 6.368664181021284e-32,
+      "forbidden_probability": 0.0,
+      "n": 4,
+      "t": 1,
+      "m": 3,
+      "s": 1,
+      "mode": "B",
+      "linear": false,
+      "mask": 7,
+      "hashes": [
+        [
+          8,
+          5
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          9,
+          4
+        ]
+      ],
+      "f": [
+        [
+          7,
+          7
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          3,
+          3
+        ]
+      ]
+    },
+    {
+      "qubits": 12,
+      "logical_ops": 92,
+      "logical_depth": 26,
+      "aer_compiled_ops": 93,
+      "amplitude_error": 1.0468535688515708e-15,
+      "residual_probability": 1.1287065938029887e-31,
+      "forbidden_probability": 0.0,
+      "n": 4,
+      "t": 1,
+      "m": 3,
+      "s": 1,
+      "mode": "A",
+      "linear": true,
+      "mask": 5,
+      "hashes": [
+        [
+          8,
+          3
+        ],
+        [
+          25,
+          3
+        ],
+        [
+          20,
+          3
+        ]
+      ],
+      "f": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          7,
+          7
+        ]
+      ]
+    },
+    {
+      "qubits": 12,
+      "logical_ops": 92,
+      "logical_depth": 26,
+      "aer_compiled_ops": 93,
+      "amplitude_error": 1.0468535688515708e-15,
+      "residual_probability": 1.1287065938029887e-31,
+      "forbidden_probability": 0.0,
+      "n": 4,
+      "t": 1,
+      "m": 3,
+      "s": 1,
+      "mode": "A",
+      "linear": true,
+      "mask": 5,
+      "hashes": [
+        [
+          22,
+          1
+        ],
+        [
+          10,
+          3
+        ],
+        [
+          24,
+          7
+        ]
+      ],
+      "f": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          7,
+          7
+        ]
+      ]
+    },
+    {
+      "qubits": 12,
+      "logical_ops": 88,
+      "logical_depth": 26,
+      "aer_compiled_ops": 89,
+      "amplitude_error": 8.037253634287729e-16,
+      "residual_probability": 1.1287065938029892e-31,
+      "forbidden_probability": 0.0,
+      "n": 4,
+      "t": 1,
+      "m": 3,
+      "s": 1,
+      "mode": "A",
+      "linear": true,
+      "mask": 4,
+      "hashes": [
+        [
+          2,
+          5
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          28,
+          6
+        ]
+      ],
+      "f": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          7,
+          7
+        ]
+      ]
+    },
+    {
+      "qubits": 18,
+      "logical_ops": 246,
+      "logical_depth": 71,
+      "aer_compiled_ops": 247,
+      "amplitude_error": 9.251707028388724e-16,
+      "residual_probability": 9.794353908070378e-32,
+      "forbidden_probability": 0.0,
+      "n": 4,
+      "t": 1,
+      "m": 3,
+      "s": 1,
+      "mode": "B",
+      "linear": true,
+      "mask": 1,
+      "hashes": [
+        [
+          25,
+          5
+        ],
+        [
+          25,
+          1
+        ],
+        [
+          9,
+          1
+        ]
+      ],
+      "f": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          7,
+          7
+        ]
+      ]
+    },
+    {
+      "qubits": 18,
+      "logical_ops": 250,
+      "logical_depth": 74,
+      "aer_compiled_ops": 251,
+      "amplitude_error": 8.037253634287729e-16,
+      "residual_probability": 7.139036158776178e-32,
+      "forbidden_probability": 0.0,
+      "n": 4,
+      "t": 1,
+      "m": 3,
+      "s": 1,
+      "mode": "B",
+      "linear": true,
+      "mask": 6,
+      "hashes": [
+        [
+          20,
+          6
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          30,
+          0
+        ]
+      ],
+      "f": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          7,
+          7
+        ]
+      ]
+    },
+    {
+      "qubits": 18,
+      "logical_ops": 266,
+      "logical_depth": 79,
+      "aer_compiled_ops": 267,
+      "amplitude_error": 9.184850993605148e-16,
+      "residual_probability": 1.091385884977516e-31,
+      "forbidden_probability": 0.0,
+      "n": 4,
+      "t": 1,
+      "m": 3,
+      "s": 1,
+      "mode": "B",
+      "linear": true,
+      "mask": 5,
+      "hashes": [
+        [
+          14,
+          3
+        ],
+        [
+          25,
+          7
+        ],
+        [
+          25,
+          0
+        ]
+      ],
+      "f": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          7,
+          7
+        ]
+      ]
+    },
+    {
+      "qubits": 12,
+      "logical_ops": 102,
+      "logical_depth": 30,
+      "aer_compiled_ops": 103,
+      "amplitude_error": 1.0468535688515708e-15,
+      "residual_probability": 1.012187832167561e-31,
+      "forbidden_probability": 6.854961491979062e-33,
+      "n": 4,
+      "t": 1,
+      "m": 3,
+      "s": 2,
+      "mode": "A",
+      "linear": false,
+      "mask": 3,
+      "hashes": [
+        [
+          26,
+          0
+        ],
+        [
+          20,
+          6
+        ],
+        [
+          22,
+          2
+        ]
+      ],
+      "f": [
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "qubits": 12,
+      "logical_ops": 102,
+      "logical_depth": 30,
+      "aer_compiled_ops": 103,
+      "amplitude_error": 1.0468535688515708e-15,
+      "residual_probability": 1.0795953802211144e-31,
+      "forbidden_probability": 6.854961491979059e-33,
+      "n": 4,
+      "t": 1,
+      "m": 3,
+      "s": 2,
+      "mode": "A",
+      "linear": false,
+      "mask": 5,
+      "hashes": [
+        [
+          25,
+          3
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          24,
+          1
+        ]
+      ],
+      "f": [
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "qubits": 12,
+      "logical_ops": 98,
+      "logical_depth": 30,
+      "aer_compiled_ops": 99,
+      "amplitude_error": 8.037253634287729e-16,
+      "residual_probability": 1.0121878321675614e-31,
+      "forbidden_probability": 6.854961491979065e-33,
+      "n": 4,
+      "t": 1,
+      "m": 3,
+      "s": 2,
+      "mode": "A",
+      "linear": false,
+      "mask": 4,
+      "hashes": [
+        [
+          5,
+          7
+        ],
+        [
+          12,
+          3
+        ],
+        [
+          17,
+          1
+        ]
+      ],
+      "f": [
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "qubits": 18,
+      "logical_ops": 282,
+      "logical_depth": 85,
+      "aer_compiled_ops": 283,
+      "amplitude_error": 5.843498856627776e-16,
+      "residual_probability": 1.4818984333830283e-31,
+      "forbidden_probability": 3.749399456654643e-33,
+      "n": 4,
+      "t": 1,
+      "m": 3,
+      "s": 2,
+      "mode": "B",
+      "linear": false,
+      "mask": 4,
+      "hashes": [
+        [
+          15,
+          1
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          16,
+          4
+        ]
+      ],
+      "f": [
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "qubits": 18,
+      "logical_ops": 270,
+      "logical_depth": 87,
+      "aer_compiled_ops": 271,
+      "amplitude_error": 9.251707028388724e-16,
+      "residual_probability": 5.829403796592858e-32,
+      "forbidden_probability": 3.7493994566546454e-33,
+      "n": 4,
+      "t": 1,
+      "m": 3,
+      "s": 2,
+      "mode": "B",
+      "linear": false,
+      "mask": 7,
+      "hashes": [
+        [
+          16,
+          7
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          9,
+          6
+        ]
+      ],
+      "f": [
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "qubits": 18,
+      "logical_ops": 258,
+      "logical_depth": 84,
+      "aer_compiled_ops": 259,
+      "amplitude_error": 7.960204194457794e-16,
+      "residual_probability": 1.546151909248922e-31,
+      "forbidden_probability": 7.601259345429116e-33,
+      "n": 4,
+      "t": 1,
+      "m": 3,
+      "s": 2,
+      "mode": "B",
+      "linear": false,
+      "mask": 4,
+      "hashes": [
+        [
+          22,
+          0
+        ],
+        [
+          17,
+          1
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "f": [
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "qubits": 12,
+      "logical_ops": 94,
+      "logical_depth": 32,
+      "aer_compiled_ops": 95,
+      "amplitude_error": 1.0468535688515708e-15,
+      "residual_probability": 9.59706241183009e-32,
+      "forbidden_probability": 5.338291660774116e-33,
+      "n": 4,
+      "t": 1,
+      "m": 3,
+      "s": 2,
+      "mode": "A",
+      "linear": true,
+      "mask": 3,
+      "hashes": [
+        [
+          17,
+          1
+        ],
+        [
+          31,
+          7
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "f": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          7
+        ]
+      ]
+    },
+    {
+      "qubits": 12,
+      "logical_ops": 94,
+      "logical_depth": 32,
+      "aer_compiled_ops": 95,
+      "amplitude_error": 1.0468535688515708e-15,
+      "residual_probability": 9.59706241183009e-32,
+      "forbidden_probability": 5.338291660774114e-33,
+      "n": 4,
+      "t": 1,
+      "m": 3,
+      "s": 2,
+      "mode": "A",
+      "linear": true,
+      "mask": 5,
+      "hashes": [
+        [
+          24,
+          2
+        ],
+        [
+          23,
+          4
+        ],
+        [
+          30,
+          4
+        ]
+      ],
+      "f": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          7
+        ]
+      ]
+    },
+    {
+      "qubits": 12,
+      "logical_ops": 86,
+      "logical_depth": 32,
+      "aer_compiled_ops": 87,
+      "amplitude_error": 5.621630614271132e-16,
+      "residual_probability": 9.597062411830092e-32,
+      "forbidden_probability": 5.338291660774111e-33,
+      "n": 4,
+      "t": 1,
+      "m": 3,
+      "s": 2,
+      "mode": "A",
+      "linear": true,
+      "mask": 0,
+      "hashes": [
+        [
+          22,
+          5
+        ],
+        [
+          15,
+          5
+        ],
+        [
+          7,
+          4
+        ]
+      ],
+      "f": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          7
+        ]
+      ]
+    },
+    {
+      "qubits": 18,
+      "logical_ops": 278,
+      "logical_depth": 89,
+      "aer_compiled_ops": 279,
+      "amplitude_error": 9.251707028388724e-16,
+      "residual_probability": 6.271134896821828e-32,
+      "forbidden_probability": 6.830887367674224e-33,
+      "n": 4,
+      "t": 1,
+      "m": 3,
+      "s": 2,
+      "mode": "B",
+      "linear": true,
+      "mask": 0,
+      "hashes": [
+        [
+          31,
+          5
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "f": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          7
+        ]
+      ]
+    },
+    {
+      "qubits": 18,
+      "logical_ops": 278,
+      "logical_depth": 91,
+      "aer_compiled_ops": 279,
+      "amplitude_error": 5.922071028003294e-16,
+      "residual_probability": 8.042990445658087e-32,
+      "forbidden_probability": 4.5197714344095384e-33,
+      "n": 4,
+      "t": 1,
+      "m": 3,
+      "s": 2,
+      "mode": "B",
+      "linear": true,
+      "mask": 3,
+      "hashes": [
+        [
+          7,
+          6
+        ],
+        [
+          12,
+          7
+        ],
+        [
+          11,
+          1
+        ]
+      ],
+      "f": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          7
+        ]
+      ]
+    },
+    {
+      "qubits": 18,
+      "logical_ops": 262,
+      "logical_depth": 91,
+      "aer_compiled_ops": 263,
+      "amplitude_error": 9.251707028388724e-16,
+      "residual_probability": 6.676812972123241e-32,
+      "forbidden_probability": 9.912375278693793e-33,
+      "n": 4,
+      "t": 1,
+      "m": 3,
+      "s": 2,
+      "mode": "B",
+      "linear": true,
+      "mask": 4,
+      "hashes": [
+        [
+          13,
+          5
+        ],
+        [
+          18,
+          5
+        ],
+        [
+          6,
+          0
+        ]
+      ],
+      "f": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          7
+        ]
+      ]
+    },
+    {
+      "qubits": 12,
+      "logical_ops": 94,
+      "logical_depth": 27,
+      "aer_compiled_ops": 95,
+      "amplitude_error": 8.037253634287729e-16,
+      "residual_probability": 1.028076754208756e-31,
+      "forbidden_probability": 8.37163132318401e-33,
+      "n": 4,
+      "t": 1,
+      "m": 3,
+      "s": 3,
+      "mode": "A",
+      "linear": false,
+      "mask": 2,
+      "hashes": [
+        [
+          26,
+          0
+        ],
+        [
+          26,
+          7
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "f": [
+        [
+          7,
+          3
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          1,
+          6
+        ]
+      ]
+    },
+    {
+      "qubits": 12,
+      "logical_ops": 94,
+      "logical_depth": 27,
+      "aer_compiled_ops": 95,
+      "amplitude_error": 8.037253634287729e-16,
+      "residual_probability": 1.028076754208756e-31,
+      "forbidden_probability": 8.37163132318401e-33,
+      "n": 4,
+      "t": 1,
+      "m": 3,
+      "s": 3,
+      "mode": "A",
+      "linear": false,
+      "mask": 2,
+      "hashes": [
+        [
+          18,
+          1
+        ],
+        [
+          31,
+          7
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "f": [
+        [
+          7,
+          3
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          1,
+          6
+        ]
+      ]
+    },
+    {
+      "qubits": 12,
+      "logical_ops": 98,
+      "logical_depth": 27,
+      "aer_compiled_ops": 99,
+      "amplitude_error": 1.0468535688515708e-15,
+      "residual_probability": 1.0088174547648833e-31,
+      "forbidden_probability": 8.371631323184014e-33,
+      "n": 4,
+      "t": 1,
+      "m": 3,
+      "s": 3,
+      "mode": "A",
+      "linear": false,
+      "mask": 5,
+      "hashes": [
+        [
+          27,
+          7
+        ],
+        [
+          8,
+          7
+        ],
+        [
+          23,
+          0
+        ]
+      ],
+      "f": [
+        [
+          7,
+          3
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          1,
+          6
+        ]
+      ]
+    },
+    {
+      "qubits": 18,
+      "logical_ops": 258,
+      "logical_depth": 78,
+      "aer_compiled_ops": 259,
+      "amplitude_error": 5.321842372594065e-16,
+      "residual_probability": 8.006937420730531e-32,
+      "forbidden_probability": 6.830887367674219e-33,
+      "n": 4,
+      "t": 1,
+      "m": 3,
+      "s": 3,
+      "mode": "B",
+      "linear": false,
+      "mask": 0,
+      "hashes": [
+        [
+          13,
+          2
+        ],
+        [
+          18,
+          3
+        ],
+        [
+          8,
+          4
+        ]
+      ],
+      "f": [
+        [
+          7,
+          3
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          1,
+          6
+        ]
+      ]
+    },
+    {
+      "qubits": 18,
+      "logical_ops": 274,
+      "logical_depth": 78,
+      "aer_compiled_ops": 275,
+      "amplitude_error": 5.922071028003293e-16,
+      "residual_probability": 7.406200777030207e-32,
+      "forbidden_probability": 4.519771434409538e-33,
+      "n": 4,
+      "t": 1,
+      "m": 3,
+      "s": 3,
+      "mode": "B",
+      "linear": false,
+      "mask": 7,
+      "hashes": [
+        [
+          19,
+          2
+        ],
+        [
+          30,
+          4
+        ],
+        [
+          8,
+          7
+        ]
+      ],
+      "f": [
+        [
+          7,
+          3
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          1,
+          6
+        ]
+      ]
+    },
+    {
+      "qubits": 18,
+      "logical_ops": 286,
+      "logical_depth": 80,
+      "aer_compiled_ops": 287,
+      "amplitude_error": 5.464682076227984e-16,
+      "residual_probability": 1.0682747256448692e-31,
+      "forbidden_probability": 7.601259345429113e-33,
+      "n": 4,
+      "t": 1,
+      "m": 3,
+      "s": 3,
+      "mode": "B",
+      "linear": false,
+      "mask": 1,
+      "hashes": [
+        [
+          4,
+          6
+        ],
+        [
+          23,
+          7
+        ],
+        [
+          23,
+          0
+        ]
+      ],
+      "f": [
+        [
+          7,
+          3
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          1,
+          6
+        ]
+      ]
+    },
+    {
+      "qubits": 12,
+      "logical_ops": 90,
+      "logical_depth": 26,
+      "aer_compiled_ops": 91,
+      "amplitude_error": 8.037253634287729e-16,
+      "residual_probability": 1.128706593802989e-31,
+      "forbidden_probability": 5.338291660774111e-33,
+      "n": 4,
+      "t": 1,
+      "m": 3,
+      "s": 3,
+      "mode": "A",
+      "linear": true,
+      "mask": 2,
+      "hashes": [
+        [
+          22,
+          0
+        ],
+        [
+          29,
+          4
+        ],
+        [
+          22,
+          1
+        ]
+      ],
+      "f": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          6
+        ]
+      ]
+    },
+    {
+      "qubits": 12,
+      "logical_ops": 94,
+      "logical_depth": 26,
+      "aer_compiled_ops": 95,
+      "amplitude_error": 1.0468535688515708e-15,
+      "residual_probability": 1.1287065938029887e-31,
+      "forbidden_probability": 5.338291660774108e-33,
+      "n": 4,
+      "t": 1,
+      "m": 3,
+      "s": 3,
+      "mode": "A",
+      "linear": true,
+      "mask": 3,
+      "hashes": [
+        [
+          12,
+          2
+        ],
+        [
+          26,
+          4
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      "f": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          6
+        ]
+      ]
+    },
+    {
+      "qubits": 12,
+      "logical_ops": 90,
+      "logical_depth": 26,
+      "aer_compiled_ops": 91,
+      "amplitude_error": 8.037253634287729e-16,
+      "residual_probability": 1.128706593802989e-31,
+      "forbidden_probability": 5.338291660774114e-33,
+      "n": 4,
+      "t": 1,
+      "m": 3,
+      "s": 3,
+      "mode": "A",
+      "linear": true,
+      "mask": 1,
+      "hashes": [
+        [
+          12,
+          5
+        ],
+        [
+          10,
+          3
+        ],
+        [
+          25,
+          5
+        ]
+      ],
+      "f": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          6
+        ]
+      ]
+    },
+    {
+      "qubits": 18,
+      "logical_ops": 270,
+      "logical_depth": 78,
+      "aer_compiled_ops": 271,
+      "amplitude_error": 5.843498856627773e-16,
+      "residual_probability": 8.366700175263634e-32,
+      "forbidden_probability": 7.601259345429114e-33,
+      "n": 4,
+      "t": 1,
+      "m": 3,
+      "s": 3,
+      "mode": "B",
+      "linear": true,
+      "mask": 4,
+      "hashes": [
+        [
+          12,
+          6
+        ],
+        [
+          17,
+          2
+        ],
+        [
+          31,
+          2
+        ]
+      ],
+      "f": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          6
+        ]
+      ]
+    },
+    {
+      "qubits": 18,
+      "logical_ops": 270,
+      "logical_depth": 79,
+      "aer_compiled_ops": 271,
+      "amplitude_error": 5.922071028003293e-16,
+      "residual_probability": 8.987928905387922e-32,
+      "forbidden_probability": 4.5197714344095356e-33,
+      "n": 4,
+      "t": 1,
+      "m": 3,
+      "s": 3,
+      "mode": "B",
+      "linear": true,
+      "mask": 4,
+      "hashes": [
+        [
+          5,
+          5
+        ],
+        [
+          31,
+          7
+        ],
+        [
+          16,
+          2
+        ]
+      ],
+      "f": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          6
+        ]
+      ]
+    },
+    {
+      "qubits": 18,
+      "logical_ops": 254,
+      "logical_depth": 75,
+      "aer_compiled_ops": 255,
+      "amplitude_error": 5.204748896376252e-16,
+      "residual_probability": 6.019531217071395e-32,
+      "forbidden_probability": 3.749399456654644e-33,
+      "n": 4,
+      "t": 1,
+      "m": 3,
+      "s": 3,
+      "mode": "B",
+      "linear": true,
+      "mask": 5,
+      "hashes": [
+        [
+          15,
+          2
+        ],
+        [
+          18,
+          0
+        ],
+        [
+          17,
+          6
+        ]
+      ],
+      "f": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          6
+        ]
+      ]
+    },
+    {
+      "qubits": 12,
+      "logical_ops": 94,
+      "logical_depth": 27,
+      "aer_compiled_ops": 95,
+      "amplitude_error": 8.037253634287731e-16,
+      "residual_probability": 1.1010213508524227e-31,
+      "forbidden_probability": 8.576261379775155e-33,
+      "n": 4,
+      "t": 1,
+      "m": 3,
+      "s": 9,
+      "mode": "A",
+      "linear": false,
+      "mask": 4,
+      "hashes": [
+        [
+          22,
+          2
+        ],
+        [
+          20,
+          1
+        ],
+        [
+          30,
+          1
+        ]
+      ],
+      "f": [
+        [
+          2,
+          7
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          5,
+          1
+        ]
+      ]
+    },
+    {
+      "qubits": 12,
+      "logical_ops": 98,
+      "logical_depth": 27,
+      "aer_compiled_ops": 99,
+      "amplitude_error": 1.0468535688515708e-15,
+      "residual_probability": 1.184799303433267e-31,
+      "forbidden_probability": 7.516999910362173e-33,
+      "n": 4,
+      "t": 1,
+      "m": 3,
+      "s": 9,
+      "mode": "A",
+      "linear": false,
+      "mask": 6,
+      "hashes": [
+        [
+          25,
+          3
+        ],
+        [
+          18,
+          2
+        ],
+        [
+          15,
+          1
+        ]
+      ],
+      "f": [
+        [
+          2,
+          7
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          5,
+          1
+        ]
+      ]
+    },
+    {
+      "qubits": 12,
+      "logical_ops": 98,
+      "logical_depth": 27,
+      "aer_compiled_ops": 99,
+      "amplitude_error": 1.0468535688515708e-15,
+      "residual_probability": 1.1010213508524224e-31,
+      "forbidden_probability": 8.576261379775154e-33,
+      "n": 4,
+      "t": 1,
+      "m": 3,
+      "s": 9,
+      "mode": "A",
+      "linear": false,
+      "mask": 5,
+      "hashes": [
+        [
+          16,
+          5
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "f": [
+        [
+          2,
+          7
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          5,
+          1
+        ]
+      ]
+    },
+    {
+      "qubits": 18,
+      "logical_ops": 282,
+      "logical_depth": 81,
+      "aer_compiled_ops": 283,
+      "amplitude_error": 9.184850993605148e-16,
+      "residual_probability": 9.296077696489884e-32,
+      "forbidden_probability": 9.912375278693796e-33,
+      "n": 4,
+      "t": 1,
+      "m": 3,
+      "s": 9,
+      "mode": "B",
+      "linear": false,
+      "mask": 2,
+      "hashes": [
+        [
+          30,
+          3
+        ],
+        [
+          11,
+          3
+        ],
+        [
+          18,
+          4
+        ]
+      ],
+      "f": [
+        [
+          2,
+          7
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          5,
+          1
+        ]
+      ]
+    },
+    {
+      "qubits": 18,
+      "logical_ops": 258,
+      "logical_depth": 81,
+      "aer_compiled_ops": 259,
+      "amplitude_error": 5.817072295949927e-16,
+      "residual_probability": 9.563242314743909e-32,
+      "forbidden_probability": 6.830887367674215e-33,
+      "n": 4,
+      "t": 1,
+      "m": 3,
+      "s": 9,
+      "mode": "B",
+      "linear": false,
+      "mask": 7,
+      "hashes": [
+        [
+          13,
+          0
+        ],
+        [
+          17,
+          6
+        ],
+        [
+          19,
+          4
+        ]
+      ],
+      "f": [
+        [
+          2,
+          7
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          5,
+          1
+        ]
+      ]
+    },
+    {
+      "qubits": 18,
+      "logical_ops": 294,
+      "logical_depth": 81,
+      "aer_compiled_ops": 295,
+      "amplitude_error": 9.184850993605148e-16,
+      "residual_probability": 8.412615496031944e-32,
+      "forbidden_probability": 4.1345854455320926e-33,
+      "n": 4,
+      "t": 1,
+      "m": 3,
+      "s": 9,
+      "mode": "B",
+      "linear": false,
+      "mask": 7,
+      "hashes": [
+        [
+          9,
+          6
+        ],
+        [
+          31,
+          4
+        ],
+        [
+          14,
+          3
+        ]
+      ],
+      "f": [
+        [
+          2,
+          7
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          5,
+          1
+        ]
+      ]
+    },
+    {
+      "qubits": 12,
+      "logical_ops": 86,
+      "logical_depth": 26,
+      "aer_compiled_ops": 87,
+      "amplitude_error": 5.621630614271132e-16,
+      "residual_probability": 1.1108917418174072e-31,
+      "forbidden_probability": 6.830887367674219e-33,
+      "n": 4,
+      "t": 1,
+      "m": 3,
+      "s": 9,
+      "mode": "A",
+      "linear": true,
+      "mask": 0,
+      "hashes": [
+        [
+          0,
+          0
+        ],
+        [
+          13,
+          2
+        ],
+        [
+          18,
+          4
+        ]
+      ],
+      "f": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          7,
+          6
+        ]
+      ]
+    },
+    {
+      "qubits": 12,
+      "logical_ops": 98,
+      "logical_depth": 26,
+      "aer_compiled_ops": 99,
+      "amplitude_error": 1.290663051314624e-15,
+      "residual_probability": 1.1108917418174066e-31,
+      "forbidden_probability": 6.830887367674219e-33,
+      "n": 4,
+      "t": 1,
+      "m": 3,
+      "s": 9,
+      "mode": "A",
+      "linear": true,
+      "mask": 7,
+      "hashes": [
+        [
+          5,
+          4
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "f": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          7,
+          6
+        ]
+      ]
+    },
+    {
+      "qubits": 12,
+      "logical_ops": 94,
+      "logical_depth": 26,
+      "aer_compiled_ops": 95,
+      "amplitude_error": 1.0468535688515708e-15,
+      "residual_probability": 1.110891741817407e-31,
+      "forbidden_probability": 6.830887367674219e-33,
+      "n": 4,
+      "t": 1,
+      "m": 3,
+      "s": 9,
+      "mode": "A",
+      "linear": true,
+      "mask": 5,
+      "hashes": [
+        [
+          31,
+          6
+        ],
+        [
+          10,
+          7
+        ],
+        [
+          6,
+          5
+        ]
+      ],
+      "f": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          7,
+          6
+        ]
+      ]
+    },
+    {
+      "qubits": 18,
+      "logical_ops": 266,
+      "logical_depth": 82,
+      "aer_compiled_ops": 267,
+      "amplitude_error": 5.204748896376252e-16,
+      "residual_probability": 4.750883027736008e-32,
+      "forbidden_probability": 3.74939945665465e-33,
+      "n": 4,
+      "t": 1,
+      "m": 3,
+      "s": 9,
+      "mode": "B",
+      "linear": true,
+      "mask": 7,
+      "hashes": [
+        [
+          28,
+          2
+        ],
+        [
+          20,
+          5
+        ],
+        [
+          12,
+          2
+        ]
+      ],
+      "f": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          7,
+          6
+        ]
+      ]
+    },
+    {
+      "qubits": 18,
+      "logical_ops": 290,
+      "logical_depth": 86,
+      "aer_compiled_ops": 291,
+      "amplitude_error": 9.184850993605148e-16,
+      "residual_probability": 1.1894850334432556e-31,
+      "forbidden_probability": 5.290143412164429e-33,
+      "n": 4,
+      "t": 1,
+      "m": 3,
+      "s": 9,
+      "mode": "B",
+      "linear": true,
+      "mask": 1,
+      "hashes": [
+        [
+          23,
+          0
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          30,
+          7
+        ]
+      ],
+      "f": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          7,
+          6
+        ]
+      ]
+    },
+    {
+      "qubits": 18,
+      "logical_ops": 250,
+      "logical_depth": 67,
+      "aer_compiled_ops": 251,
+      "amplitude_error": 7.960204194457794e-16,
+      "residual_probability": 7.734841654556128e-32,
+      "forbidden_probability": 5.290143412164441e-33,
+      "n": 4,
+      "t": 1,
+      "m": 3,
+      "s": 9,
+      "mode": "B",
+      "linear": true,
+      "mask": 4,
+      "hashes": [
+        [
+          0,
+          7
+        ],
+        [
+          14,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "f": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          7,
+          6
+        ]
+      ]
+    }
+  ],
+  "input_only_cases": [
+    {
+      "qubits": 8,
+      "logical_ops": 20,
+      "logical_depth": 7,
+      "aer_compiled_ops": 21,
+      "amplitude_error": 1.224646799147353e-16,
+      "residual_probability": 0.0,
+      "forbidden_probability": 0.0,
+      "n": 4,
+      "t": 2,
+      "m": 5,
+      "s": 1,
+      "mode": "A",
+      "mask": 21,
+      "hashes": [
+        [
+          60,
+          2
+        ],
+        [
+          182,
+          14
+        ],
+        [
+          39,
+          5
+        ],
+        [
+          190,
+          0
+        ]
+      ],
+      "f": [
+        [
+          26,
+          26,
+          7,
+          7
+        ],
+        [
+          10,
+          10,
+          6,
+          6
+        ],
+        [
+          2,
+          2,
+          4,
+          4
+        ],
+        [
+          29,
+          29,
+          14,
+          14
+        ]
+      ]
+    },
+    {
+      "qubits": 8,
+      "logical_ops": 20,
+      "logical_depth": 7,
+      "aer_compiled_ops": 21,
+      "amplitude_error": 1.224646799147353e-16,
+      "residual_probability": 0.0,
+      "forbidden_probability": 0.0,
+      "n": 4,
+      "t": 2,
+      "m": 5,
+      "s": 1,
+      "mode": "B",
+      "mask": 7,
+      "hashes": [
+        [
+          17,
+          6
+        ],
+        [
+          27,
+          4
+        ],
+        [
+          126,
+          11
+        ],
+        [
+          190,
+          2
+        ]
+      ],
+      "f": [
+        [
+          26,
+          26,
+          7,
+          7
+        ],
+        [
+          10,
+          10,
+          6,
+          6
+        ],
+        [
+          2,
+          2,
+          4,
+          4
+        ],
+        [
+          29,
+          29,
+          14,
+          14
+        ]
+      ]
+    },
+    {
+      "qubits": 8,
+      "logical_ops": 20,
+      "logical_depth": 7,
+      "aer_compiled_ops": 21,
+      "amplitude_error": 1.224646799147353e-16,
+      "residual_probability": 0.0,
+      "forbidden_probability": 3.749399456654644e-33,
+      "n": 4,
+      "t": 2,
+      "m": 5,
+      "s": 4,
+      "mode": "A",
+      "mask": 20,
+      "hashes": [
+        [
+          42,
+          8
+        ],
+        [
+          188,
+          11
+        ],
+        [
+          185,
+          0
+        ],
+        [
+          239,
+          10
+        ]
+      ],
+      "f": [
+        [
+          14,
+          28,
+          9,
+          25
+        ],
+        [
+          14,
+          28,
+          9,
+          25
+        ],
+        [
+          22,
+          26,
+          2,
+          19
+        ],
+        [
+          22,
+          26,
+          2,
+          19
+        ]
+      ]
+    },
+    {
+      "qubits": 8,
+      "logical_ops": 20,
+      "logical_depth": 7,
+      "aer_compiled_ops": 21,
+      "amplitude_error": 1.224646799147353e-16,
+      "residual_probability": 0.0,
+      "forbidden_probability": 3.749399456654644e-33,
+      "n": 4,
+      "t": 2,
+      "m": 5,
+      "s": 4,
+      "mode": "B",
+      "mask": 5,
+      "hashes": [
+        [
+          25,
+          1
+        ],
+        [
+          160,
+          11
+        ],
+        [
+          21,
+          7
+        ],
+        [
+          115,
+          7
+        ]
+      ],
+      "f": [
+        [
+          14,
+          28,
+          9,
+          25
+        ],
+        [
+          14,
+          28,
+          9,
+          25
+        ],
+        [
+          22,
+          26,
+          2,
+          19
+        ],
+        [
+          22,
+          26,
+          2,
+          19
+        ]
+      ]
+    },
+    {
+      "qubits": 8,
+      "logical_ops": 20,
+      "logical_depth": 7,
+      "aer_compiled_ops": 21,
+      "amplitude_error": 1.224646799147353e-16,
+      "residual_probability": 0.0,
+      "forbidden_probability": 3.749399456654644e-33,
+      "n": 4,
+      "t": 2,
+      "m": 5,
+      "s": 9,
+      "mode": "A",
+      "mask": 0,
+      "hashes": [
+        [
+          165,
+          6
+        ],
+        [
+          126,
+          4
+        ],
+        [
+          106,
+          15
+        ],
+        [
+          187,
+          10
+        ]
+      ],
+      "f": [
+        [
+          8,
+          26,
+          4,
+          23
+        ],
+        [
+          16,
+          10,
+          17,
+          18
+        ],
+        [
+          26,
+          8,
+          23,
+          4
+        ],
+        [
+          10,
+          16,
+          18,
+          17
+        ]
+      ]
+    },
+    {
+      "qubits": 8,
+      "logical_ops": 20,
+      "logical_depth": 7,
+      "aer_compiled_ops": 21,
+      "amplitude_error": 1.6852686060332119e-16,
+      "residual_probability": 0.0,
+      "forbidden_probability": 3.7493994566546427e-33,
+      "n": 4,
+      "t": 2,
+      "m": 5,
+      "s": 9,
+      "mode": "B",
+      "mask": 23,
+      "hashes": [
+        [
+          165,
+          7
+        ],
+        [
+          16,
+          10
+        ],
+        [
+          25,
+          5
+        ],
+        [
+          205,
+          3
+        ]
+      ],
+      "f": [
+        [
+          8,
+          26,
+          4,
+          23
+        ],
+        [
+          16,
+          10,
+          17,
+          18
+        ],
+        [
+          26,
+          8,
+          23,
+          4
+        ],
+        [
+          10,
+          16,
+          18,
+          17
+        ]
+      ]
+    },
+    {
+      "qubits": 16,
+      "logical_ops": 40,
+      "logical_depth": 9,
+      "aer_compiled_ops": 41,
+      "amplitude_error": 1.224646799147353e-16,
+      "residual_probability": 0.0,
+      "forbidden_probability": 0.0,
+      "n": 5,
+      "t": 3,
+      "m": 6,
+      "s": 1,
+      "mode": "A",
+      "mask": 31,
+      "hashes": [
+        [
+          497,
+          12
+        ],
+        [
+          10,
+          0
+        ],
+        [
+          43,
+          10
+        ],
+        [
+          1002,
+          28
+        ]
+      ],
+      "f": [
+        [
+          18,
+          18,
+          16,
+          16,
+          27,
+          27,
+          61,
+          61
+        ],
+        [
+          43,
+          43,
+          56,
+          56,
+          19,
+          19,
+          63,
+          63
+        ],
+        [
+          58,
+          58,
+          36,
+          36,
+          42,
+          42,
+          22,
+          22
+        ],
+        [
+          54,
+          54,
+          33,
+          33,
+          32,
+          32,
+          53,
+          53
+        ]
+      ]
+    },
+    {
+      "qubits": 16,
+      "logical_ops": 40,
+      "logical_depth": 9,
+      "aer_compiled_ops": 41,
+      "amplitude_error": 1.224646799147353e-16,
+      "residual_probability": 0.0,
+      "forbidden_probability": 0.0,
+      "n": 5,
+      "t": 3,
+      "m": 6,
+      "s": 1,
+      "mode": "B",
+      "mask": 8,
+      "hashes": [
+        [
+          98,
+          5
+        ],
+        [
+          216,
+          23
+        ],
+        [
+          627,
+          2
+        ],
+        [
+          970,
+          29
+        ]
+      ],
+      "f": [
+        [
+          18,
+          18,
+          16,
+          16,
+          27,
+          27,
+          61,
+          61
+        ],
+        [
+          43,
+          43,
+          56,
+          56,
+          19,
+          19,
+          63,
+          63
+        ],
+        [
+          58,
+          58,
+          36,
+          36,
+          42,
+          42,
+          22,
+          22
+        ],
+        [
+          54,
+          54,
+          33,
+          33,
+          32,
+          32,
+          53,
+          53
+        ]
+      ]
+    },
+    {
+      "qubits": 16,
+      "logical_ops": 40,
+      "logical_depth": 9,
+      "aer_compiled_ops": 41,
+      "amplitude_error": 2.303328157969851e-16,
+      "residual_probability": 0.0,
+      "forbidden_probability": 3.749399456654644e-33,
+      "n": 5,
+      "t": 3,
+      "m": 6,
+      "s": 8,
+      "mode": "A",
+      "mask": 40,
+      "hashes": [
+        [
+          543,
+          4
+        ],
+        [
+          858,
+          0
+        ],
+        [
+          606,
+          28
+        ],
+        [
+          391,
+          25
+        ]
+      ],
+      "f": [
+        [
+          59,
+          51,
+          57,
+          18,
+          1,
+          7,
+          32,
+          17
+        ],
+        [
+          59,
+          51,
+          57,
+          18,
+          1,
+          7,
+          32,
+          17
+        ],
+        [
+          13,
+          39,
+          5,
+          38,
+          22,
+          9,
+          20,
+          50
+        ],
+        [
+          13,
+          39,
+          5,
+          38,
+          22,
+          9,
+          20,
+          50
+        ]
+      ]
+    },
+    {
+      "qubits": 16,
+      "logical_ops": 40,
+      "logical_depth": 9,
+      "aer_compiled_ops": 41,
+      "amplitude_error": 1.224646799147353e-16,
+      "residual_probability": 0.0,
+      "forbidden_probability": 3.749399456654644e-33,
+      "n": 5,
+      "t": 3,
+      "m": 6,
+      "s": 8,
+      "mode": "B",
+      "mask": 58,
+      "hashes": [
+        [
+          786,
+          18
+        ],
+        [
+          645,
+          3
+        ],
+        [
+          940,
+          19
+        ],
+        [
+          737,
+          18
+        ]
+      ],
+      "f": [
+        [
+          59,
+          51,
+          57,
+          18,
+          1,
+          7,
+          32,
+          17
+        ],
+        [
+          59,
+          51,
+          57,
+          18,
+          1,
+          7,
+          32,
+          17
+        ],
+        [
+          13,
+          39,
+          5,
+          38,
+          22,
+          9,
+          20,
+          50
+        ],
+        [
+          13,
+          39,
+          5,
+          38,
+          22,
+          9,
+          20,
+          50
+        ]
+      ]
+    },
+    {
+      "qubits": 16,
+      "logical_ops": 40,
+      "logical_depth": 9,
+      "aer_compiled_ops": 41,
+      "amplitude_error": 1.224646799147353e-16,
+      "residual_probability": 0.0,
+      "forbidden_probability": 3.749399456654644e-33,
+      "n": 5,
+      "t": 3,
+      "m": 6,
+      "s": 17,
+      "mode": "A",
+      "mask": 0,
+      "hashes": [
+        [
+          26,
+          7
+        ],
+        [
+          994,
+          21
+        ],
+        [
+          739,
+          5
+        ],
+        [
+          601,
+          20
+        ]
+      ],
+      "f": [
+        [
+          32,
+          12,
+          60,
+          61,
+          8,
+          47,
+          22,
+          56
+        ],
+        [
+          18,
+          58,
+          30,
+          44,
+          20,
+          0,
+          57,
+          4
+        ],
+        [
+          12,
+          32,
+          61,
+          60,
+          47,
+          8,
+          56,
+          22
+        ],
+        [
+          58,
+          18,
+          44,
+          30,
+          0,
+          20,
+          4,
+          57
+        ]
+      ]
+    },
+    {
+      "qubits": 16,
+      "logical_ops": 40,
+      "logical_depth": 9,
+      "aer_compiled_ops": 41,
+      "amplitude_error": 1.224646799147353e-16,
+      "residual_probability": 0.0,
+      "forbidden_probability": 3.749399456654644e-33,
+      "n": 5,
+      "t": 3,
+      "m": 6,
+      "s": 17,
+      "mode": "B",
+      "mask": 7,
+      "hashes": [
+        [
+          1014,
+          15
+        ],
+        [
+          632,
+          27
+        ],
+        [
+          76,
+          28
+        ],
+        [
+          337,
+          2
+        ]
+      ],
+      "f": [
+        [
+          32,
+          12,
+          60,
+          61,
+          8,
+          47,
+          22,
+          56
+        ],
+        [
+          18,
+          58,
+          30,
+          44,
+          20,
+          0,
+          57,
+          4
+        ],
+        [
+          12,
+          32,
+          61,
+          60,
+          47,
+          8,
+          56,
+          22
+        ],
+        [
+          58,
+          18,
+          44,
+          30,
+          0,
+          20,
+          4,
+          57
+        ]
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "mode": "A",
+      "n": 3,
+      "t": 1,
+      "m": 2,
+      "s": 3,
+      "s1": 1,
+      "s2": 1,
+      "quantum_circuit_width": 8,
+      "tau": 4,
+      "M": 6,
+      "k": 0,
+      "trials": 100,
+      "actual_aer_one_shot_circuits": 600,
+      "correct": 0,
+      "failure": 100,
+      "wrong": 0,
+      "measurement_histogram": {
+        "0": 600
+      },
+      "sample_rows": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "f": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ]
+      ]
+    },
+    {
+      "mode": "B",
+      "n": 3,
+      "t": 1,
+      "m": 2,
+      "s": 3,
+      "s1": 1,
+      "s2": 1,
+      "quantum_circuit_width": 14,
+      "tau": 4,
+      "M": 6,
+      "k": 5,
+      "trials": 100,
+      "actual_aer_one_shot_circuits": 600,
+      "correct": 98,
+      "failure": 2,
+      "wrong": 0,
+      "measurement_histogram": {
+        "0": 284,
+        "2": 316
+      },
+      "sample_rows": [
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          2
+        ],
+        [
+          0,
+          2,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          2,
+          2,
+          2,
+          2,
+          0
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          2,
+          0,
+          0,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          0,
+          2,
+          2
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          2,
+          2,
+          2,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          0,
+          2,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          0,
+          2
+        ],
+        [
+          2,
+          2,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          2,
+          2,
+          2,
+          0,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          0
+        ],
+        [
+          2,
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          2,
+          2,
+          0,
+          2,
+          0
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          0,
+          0,
+          2,
+          0,
+          2
+        ],
+        [
+          0,
+          2,
+          2,
+          2,
+          0,
+          2
+        ],
+        [
+          2,
+          0,
+          2,
+          2,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          2,
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          2,
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          2,
+          2,
+          0,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          0,
+          2,
+          2
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          2,
+          2
+        ],
+        [
+          0,
+          2,
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          2,
+          2,
+          0,
+          2,
+          0,
+          2
+        ],
+        [
+          0,
+          2,
+          2,
+          2,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          2,
+          0,
+          2,
+          0
+        ],
+        [
+          2,
+          0,
+          2,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          2,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          2,
+          0,
+          2,
+          0,
+          2,
+          0
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          2,
+          0,
+          0,
+          2,
+          2,
+          2
+        ],
+        [
+          0,
+          2,
+          2,
+          2,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          0,
+          2,
+          0,
+          2
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          2,
+          2
+        ],
+        [
+          0,
+          2,
+          0,
+          2,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          2,
+          2,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          2,
+          0,
+          2,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0,
+          2,
+          2
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          2,
+          2,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          2,
+          0,
+          0,
+          2,
+          0,
+          2
+        ],
+        [
+          2,
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          2,
+          2,
+          0
+        ],
+        [
+          2,
+          2,
+          2,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          2,
+          0,
+          2
+        ],
+        [
+          2,
+          2,
+          0,
+          2,
+          0,
+          2
+        ],
+        [
+          2,
+          2,
+          0,
+          0,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          0,
+          2,
+          2,
+          2
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          2,
+          2,
+          2,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          0,
+          2,
+          2,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          2,
+          2,
+          2,
+          0
+        ],
+        [
+          2,
+          2,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          2,
+          0,
+          2
+        ],
+        [
+          0,
+          2,
+          2,
+          0,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          0,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          0,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          0,
+          2,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          2,
+          2,
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          2,
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          2,
+          2
+        ],
+        [
+          0,
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          2,
+          0,
+          2
+        ],
+        [
+          2,
+          2,
+          0,
+          2,
+          2,
+          2
+        ],
+        [
+          0,
+          2,
+          0,
+          0,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          0
+        ],
+        [
+          2,
+          2,
+          2,
+          0,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          2,
+          2,
+          2,
+          0,
+          2,
+          0
+        ],
+        [
+          2,
+          0,
+          2,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          2,
+          0,
+          2
+        ],
+        [
+          0,
+          2,
+          0,
+          0,
+          2,
+          2
+        ],
+        [
+          0,
+          2,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          2,
+          2,
+          0
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          2,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          2,
+          2
+        ],
+        [
+          0,
+          2,
+          0,
+          0,
+          2,
+          2
+        ],
+        [
+          2,
+          0,
+          2,
+          0,
+          2,
+          0
+        ],
+        [
+          2,
+          2,
+          0,
+          2,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "f": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ]
+      ]
+    }
+  ]
+}

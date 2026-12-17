@@ -1,0 +1,8 @@
+Versions: 2.6.3 0.18.4 2.5.5
+Explicit Qiskit/Aer full register cases complete n= 3 count 48
+Explicit Qiskit/Aer full register cases complete n= 4 count 96
+Input-only phase abstraction checks 12
+Actual Aer measured A M 6 success 0 / 100 one-shot circuits 600
+Actual Aer measured B M 6 success 98 / 100 one-shot circuits 600
+Full cases 96 max width 18 max amplitude error 1.290663051314624e-15 max residual probability 1.8001281045120188e-31
+PASS: all Qiskit/Aer assertions

@@ -1,0 +1,172 @@
+[
+  {
+    "case": {
+      "n": 5,
+      "t": 1,
+      "p": 4,
+      "key1": 1,
+      "key2": 15,
+      "delta": 1,
+      "rho": 0.25,
+      "structural": [
+        6,
+        7
+      ],
+      "observed": [
+        6,
+        7
+      ],
+      "s": 1
+    },
+    "R": 2,
+    "M_theorem": 21,
+    "Mr_theorem": 6,
+    "rows": [
+      {
+        "M": 4,
+        "false_mark_avg": 0.7391846520560111,
+        "false_mark_max": 0.7660827636718734,
+        "hybrid_bound": 2.412691263908643,
+        "ideal_success": 0.9453124999999999,
+        "success_lower": 0
+      },
+      {
+        "M": 5,
+        "false_mark_avg": 0.46528491298002744,
+        "false_mark_max": 0.5044431090354907,
+        "hybrid_bound": 1.9141887811074736,
+        "ideal_success": 0.9453124999999999,
+        "success_lower": 0
+      },
+      {
+        "M": 6,
+        "false_mark_avg": 0.2705096067012545,
+        "false_mark_max": 0.307654406875371,
+        "hybrid_bound": 1.4595421038025518,
+        "ideal_success": 0.9453124999999999,
+        "success_lower": 0
+      },
+      {
+        "M": 7,
+        "false_mark_avg": 0.151291786999422,
+        "false_mark_max": 0.1808050785766675,
+        "hybrid_bound": 1.0915231663233027,
+        "ideal_success": 0.9453124999999999,
+        "success_lower": 0
+      },
+      {
+        "M": 10,
+        "false_mark_avg": 0.02474691847785519,
+        "false_mark_max": 0.03472234991365402,
+        "hybrid_bound": 0.44145439516796026,
+        "ideal_success": 0.9453124999999999,
+        "success_lower": 0.5038581048320396
+      },
+      {
+        "M": 14,
+        "false_mark_avg": 0.0022873221635403658,
+        "false_mark_max": 0.004074271947928459,
+        "hybrid_bound": 0.1342112589832924,
+        "ideal_success": 0.9453124999999999,
+        "success_lower": 0.8111012410167076
+      },
+      {
+        "M": 21,
+        "false_mark_avg": 4.53833842282066e-05,
+        "false_mark_max": 0.00011995067443167015,
+        "hybrid_bound": 0.018904871086498496,
+        "ideal_success": 0.9453124999999999,
+        "success_lower": 0.9264076289135014
+      }
+    ],
+    "recovery_failure_at_Mr": [
+      0.14592999964952724,
+      0.10598754882812766
+    ]
+  },
+  {
+    "case": {
+      "n": 6,
+      "t": 1,
+      "p": 4,
+      "key1": 1,
+      "key2": 53,
+      "delta": 1,
+      "rho": 0.25,
+      "structural": [
+        24,
+        26
+      ],
+      "observed": [
+        24,
+        26
+      ],
+      "s": 1
+    },
+    "R": 4,
+    "M_theorem": 24,
+    "Mr_theorem": 6,
+    "rows": [
+      {
+        "M": 4,
+        "false_mark_avg": 0.7135719176261649,
+        "false_mark_max": 0.7613449096679681,
+        "hybrid_bound": 4.725499927790803,
+        "ideal_success": 0.9991823155432941,
+        "success_lower": 0
+      },
+      {
+        "M": 5,
+        "false_mark_avg": 0.4310340261267072,
+        "false_mark_max": 0.4962382316589349,
+        "hybrid_bound": 3.672693304812618,
+        "ideal_success": 0.9991823155432941,
+        "success_lower": 0
+      },
+      {
+        "M": 6,
+        "false_mark_avg": 0.2405014730437895,
+        "false_mark_max": 0.29862215183675234,
+        "hybrid_bound": 2.7433912942183523,
+        "ideal_success": 0.9991823155432941,
+        "success_lower": 0
+      },
+      {
+        "M": 7,
+        "false_mark_avg": 0.12916921130229822,
+        "false_mark_max": 0.17265719224815224,
+        "hybrid_bound": 2.0105199629377504,
+        "ideal_success": 0.9991823155432941,
+        "success_lower": 0
+      },
+      {
+        "M": 10,
+        "false_mark_avg": 0.018646868133255307,
+        "false_mark_max": 0.0310834051252913,
+        "hybrid_bound": 0.7638917779217423,
+        "ideal_success": 0.9991823155432941,
+        "success_lower": 0.23529053762155172
+      },
+      {
+        "M": 14,
+        "false_mark_avg": 0.0014221091709566277,
+        "false_mark_max": 0.0032624566329966607,
+        "hybrid_bound": 0.2109576866346438,
+        "ideal_success": 0.9991823155432941,
+        "success_lower": 0.7882246289086503
+      },
+      {
+        "M": 24,
+        "false_mark_avg": 3.262803813826577e-06,
+        "false_mark_max": 1.7244832615297803e-05,
+        "hybrid_bound": 0.010104721922064826,
+        "ideal_success": 0.9991823155432941,
+        "success_lower": 0.9890775936212293
+      }
+    ],
+    "recovery_failure_at_Mr": [
+      0.10598754882812622,
+      0.1459299996495258
+    ]
+  }
+]

@@ -1,0 +1,14 @@
+Qiskit 2.6.3 Aer 0.18.4
+Executed actual remote-CX rank circuit 2 3 width 22 CX 64 row error -3.552713678800501e-15 ancilla marginal sum 1.7011848303961385e-20
+Executed actual remote-CX rank circuit 3 3 width 31 CX 120 row error -4.285460875053104e-14 ancilla marginal sum 3.468281577763655e-20
+Projected promise verified: [0, 1] rho 0 R 1
+Actual coherent Aer 3 wavefront True width 36 success 0.1249999999882653 db fidelity 0.6249999999731392 hybrid distance 1.2247448713915885
+Actual coherent Aer 5 wavefront False width 24 success 0.9062500000141257 db fidelity 0.8906249999922218 hybrid distance 0.35355339059327406
+Actual coherent Aer 11 wavefront False width 36 success 1.0000000000001523 db fidelity 1.0000000000001472 hybrid distance 2.1073424255447017e-08
+Exact mask ensemble M 2 success 0.154375 distance 1.3910296017036965 bound 2.0
+Exact mask ensemble M 3 success 0.3604687500000002 distance 1.0014437357947457 bound 1.4142135623730951
+Exact mask ensemble M 5 success 0.812490234375 distance 0.3973524672847234 bound 0.7071067811865476
+Exact mask ensemble M 7 success 0.9236505126953125 distance 0.1926785326192398 bound 0.3535533905932738
+Exact mask ensemble M 9 success 0.990045166015625 distance 0.060532053269395994 bound 0.1767766952966369
+Exact mask ensemble M 11 success 0.9981103515625 distance 0.01995021116569764 bound 0.08838834764831845
+PASS all offline Simon checks

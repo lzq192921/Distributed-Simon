@@ -1,0 +1,4 @@
+Actual conditional recovery banks: 185 / 200 circuits 64 used shots 800
+Actual 2-iteration Aer 5 success 0.3125801086410688 db fidelity 0.5475640296827088 distance 0.935283838936074
+Actual 2-iteration Aer 7 success 0.4692382812270234 db fidelity 0.7499999999909394 distance 0.7071067811865476
+PASS additional checks

@@ -1,0 +1,1 @@
+{'qubits': 20, 'mask': 19, 'remote_CX': 10, 'zero_prob': 1.0, 'compiled_gates': 542, 'notes': 'full reversible truth-table XOR gates; not a cipher synthesis'}

@@ -1,0 +1,2 @@
+factored end-to-end trials 5 {'trials': 200, 'search_samples': 4, 'recovery_samples': 7, 'marked_candidates': 36, 'correct': 35, 'wrong': 0, 'rank_fail': 144, 'verify_fail': 21, 'circuit_count': 467, 'used_shots': 1400}
+factored end-to-end trials 6 {'trials': 200, 'search_samples': 4, 'recovery_samples': 7, 'marked_candidates': 7, 'correct': 7, 'wrong': 0, 'rank_fail': 165, 'verify_fail': 28, 'circuit_count': 1120, 'used_shots': 1400}

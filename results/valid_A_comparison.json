@@ -1,0 +1,198 @@
+{
+  "n": 3,
+  "t": 1,
+  "m": 3,
+  "s": 3,
+  "f": [
+    [
+      1,
+      5
+    ],
+    [
+      5,
+      1
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      3,
+      0
+    ]
+  ],
+  "F": [
+    4,
+    4,
+    3,
+    3
+  ],
+  "rho": 0.0,
+  "records": [
+    {
+      "name": "Tan",
+      "n": 3,
+      "t": 1,
+      "m": 3,
+      "s": 3,
+      "qubits": 23,
+      "remote_CX": 4,
+      "state_transfers": 12,
+      "ebits": 16,
+      "collector_sort_flags": 1,
+      "compiled_gates": 473,
+      "compiled_depth": 194,
+      "prob_error": 1.1102230246251565e-16,
+      "probability": [
+        0.4999999999999999,
+        1.874699728327322e-33,
+        0.5,
+        1.874699728327322e-33
+      ]
+    },
+    {
+      "name": "Li",
+      "n": 3,
+      "t": 1,
+      "m": 3,
+      "s": 3,
+      "qubits": 20,
+      "remote_CX": 4,
+      "state_transfers": 12,
+      "ebits": 16,
+      "collector_sort_flags": 0,
+      "compiled_gates": 83,
+      "compiled_depth": 33,
+      "prob_error": 2.7755575615628914e-17,
+      "probability": [
+        0.24999999999999997,
+        1.0541384478069882e-32,
+        1.0541384478069882e-32,
+        0.24999999999999997,
+        0.25,
+        1.4200651372405631e-32,
+        1.4200651372405631e-32,
+        0.25
+      ]
+    },
+    {
+      "name": "A",
+      "n": 3,
+      "t": 1,
+      "m": 3,
+      "s": 3,
+      "qubits": 10,
+      "remote_CX": 4,
+      "state_transfers": 0,
+      "ebits": 4,
+      "collector_sort_flags": 0,
+      "compiled_gates": 49,
+      "compiled_depth": 14,
+      "prob_error": 2.751056014553216e-32,
+      "probability": [
+        2.751056014553216e-32,
+        7.390756161586018e-33,
+        1.0,
+        1.857906002843634e-32
+      ],
+      "mask": 4,
+      "hashes": []
+    },
+    {
+      "name": "B",
+      "n": 3,
+      "t": 1,
+      "m": 3,
+      "s": 3,
+      "qubits": 16,
+      "remote_CX": 4,
+      "state_transfers": 0,
+      "ebits": 4,
+      "collector_sort_flags": 0,
+      "compiled_gates": 151,
+      "compiled_depth": 46,
+      "prob_error": 2.220446049250313e-16,
+      "probability": [
+        4.687790234112778e-32,
+        1.0167677319384509e-31,
+        0.9999999999999998,
+        4.5337158385618023e-32
+      ],
+      "mask": 3,
+      "hashes": [
+        [
+          25,
+          4
+        ],
+        [
+          17,
+          2
+        ],
+        [
+          17,
+          0
+        ]
+      ]
+    },
+    {
+      "name": "Mux",
+      "n": 3,
+      "t": 1,
+      "m": 3,
+      "s": 3,
+      "qubits": 12,
+      "remote_CX": 6,
+      "state_transfers": 0,
+      "ebits": 6,
+      "collector_sort_flags": 0,
+      "compiled_gates": 57,
+      "compiled_depth": 16,
+      "prob_error": 5.551115123125783e-17,
+      "probability": [
+        0.25,
+        1.838646703399763e-32,
+        1.296978906540853e-32,
+        0.24999999999999994,
+        0.24999999999999997,
+        1.343336136210097e-32,
+        1.5287068933573685e-32,
+        0.25
+      ],
+      "mask": 2,
+      "hashes": []
+    },
+    {
+      "name": "FlagMux",
+      "n": 3,
+      "t": 1,
+      "m": 3,
+      "s": 3,
+      "qubits": 14,
+      "remote_CX": 8,
+      "state_transfers": 0,
+      "ebits": 8,
+      "collector_sort_flags": 0,
+      "compiled_gates": 79,
+      "compiled_depth": 32,
+      "prob_error": 1.1102230246251565e-16,
+      "probability": [
+        0.2499999999999999,
+        2.3038936959732306e-32,
+        2.1401896507003156e-32,
+        0.25,
+        0.24999999999999994,
+        2.8617969863554816e-32,
+        2.3417959013709282e-32,
+        0.24999999999999994
+      ],
+      "mask": 7,
+      "hashes": []
+    }
+  ],
+  "mask_avg_A": [
+    0.5,
+    1.2984908095011186e-32,
+    0.5,
+    1.2984908095011183e-32
+  ]
+}
